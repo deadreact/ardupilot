@@ -219,6 +219,10 @@ public:
         k_actuator4             = 187,
         k_actuator5             = 188,
         k_actuator6             = 189,
+        k_external_pwm_in1      = 190,
+        k_external_pwm_out1     = 191,
+        k_external_pwm_in2      = 192,
+        k_external_pwm_out2     = 193,
         k_nr_aux_servo_functions         ///< This must be the last enum value (only add new values _before_ this one)
     } Function;
 
