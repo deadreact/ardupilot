@@ -189,6 +189,8 @@ public:
         k_rcin15_mapped         = 154,
         k_rcin16_mapped         = 155,
         k_lift_release          = 156,
+        k_extra_throttle        = 157,
+        k_extra_steering        = 158,
         k_motor13               = 160,
         k_motor14               = 161,
         k_motor15               = 162,
@@ -219,10 +221,6 @@ public:
         k_actuator4             = 187,
         k_actuator5             = 188,
         k_actuator6             = 189,
-        k_external_pwm_in1      = 190,
-        k_external_pwm_out1     = 191,
-        k_external_pwm_in2      = 192,
-        k_external_pwm_out2     = 193,
         k_nr_aux_servo_functions         ///< This must be the last enum value (only add new values _before_ this one)
     } Function;
 
@@ -516,11 +514,8 @@ public:
     // return the current function for a channel
     static SRV_Channel::Function channel_function(uint8_t channel);
 
-    // change a channel function at runtime and optionally save it to storage
-    // channel is zero based; save=false avoids flash writes for temporary switching
-    static bool set_channel_function(uint8_t channel,
-                                     SRV_Channel::Function function,
-                                     bool save);
+    // return the reverse flag for a channel
+    static bool channel_reversed(uint8_t channel);
 
     // refresh aux servo to function mapping
     static void update_aux_servo_function(void);
