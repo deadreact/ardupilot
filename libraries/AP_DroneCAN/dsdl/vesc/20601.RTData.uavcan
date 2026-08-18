@@ -47,4 +47,3 @@ float16 battery_wh_tot
 
 uint8 fault_code
 uint8 vesc_id
-

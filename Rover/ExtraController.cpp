@@ -20,7 +20,7 @@ const AP_Param::GroupInfo ExtraController::var_info[] = {
     // @DisplayName: Extra controller signal timeout
     // @Description: Maximum time without a valid ExtraThrottle or ExtraSteering pulse before extraArm is automatically cleared.
     // @Units: ms
-    // @Range: 20 1000, 0 - disabled
+    // @Range: 20 1000
     // @Increment: 10
     // @User: Advanced
     AP_GROUPINFO("TIMEOUT", 14, ExtraController, timeout_ms, 100),
